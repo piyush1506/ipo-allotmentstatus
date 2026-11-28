@@ -1,0 +1,1 @@
+document.getElementById('subscribe').addEventListener('submit',function(e){e.preventDefault();document.getElementById('message').textContent='Thanks for your interest! Newsletter signup backend coming soon.';this.reset();});
